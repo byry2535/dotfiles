@@ -1,0 +1,80 @@
+{
+    // === Theme & Appearance ===
+    "workbench.colorTheme": "One Dark Pro Darker",
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.colorCustomizations": {
+        "editorCursor.foreground": "#a0a0a0",
+        "terminalCursor.foreground": "#a0a0a0"
+    },
+
+    // === Window & Title Bar ===
+    "window.titleBarStyle": "custom",
+    "window.menuBarVisibility": "compact",
+    "window.commandCenter": false,
+    "workbench.layoutControl.enabled": false,
+    "workbench.browser.showInTitleBar": false,
+
+    // === Workspace, Explorer & Startup ===
+    "workbench.startupEditor": "none",
+    "workbench.tips.enabled": false,
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.notifications.position": "top-right",
+    "workbench.list.smoothScrolling": true,
+    "workbench.tree.enableStickyScroll": false,
+    "breadcrumbs.enabled": false,
+    "explorer.compactFolders": false,
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+
+    // === Files & Formatting ===
+    "files.trimTrailingWhitespace": true,
+
+    // === Editor ===
+    "editor.fontLigatures": true,
+    "editor.wordWrap": "on",
+    "editor.wrappingStrategy": "advanced",
+    "editor.stickyScroll.enabled": false,
+    "editor.hideCursorInTyping": true,
+    "editor.linkedEditing": true,
+    "editor.lightbulb.enabled": "off",
+    "editor.tabCompletion": "on",
+    "editor.renderLineHighlight": "none",
+    "editor.occurrencesHighlight": "off",
+    "editor.renderWhitespace": "selection",
+    "editor.guides.indentation": false,
+    "editor.overviewRulerBorder": false,
+    "editor.hideCursorInOverviewRuler": true,
+    "editor.bracketPairColorization.enabled": true,
+    "editor.cursorBlinking": "smooth",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.smoothScrolling": true,
+    "editor.scrollbar.verticalScrollbarSize": 2,
+    "editor.scrollbar.horizontalScrollbarSize": 2,
+
+    // === Terminal ===
+    "terminal.integrated.initialHint": false,
+    "terminal.integrated.stickyScroll.enabled": false,
+    "terminal.integrated.cursorStyle": "underline",
+    "terminal.integrated.cursorStyleInactive": "underline",
+    "terminal.integrated.cursorBlinking": true,
+
+    // === Python ===
+    "python.analysis.typeCheckingMode": "basic",
+
+    // === AI & Chat (Disabled) ===
+    "chat.disableAIFeatures": true,
+    "chat.titleBar.signIn.enabled": false,
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+
+    // === Privacy, Updates & Telemetry ===
+    "telemetry.telemetryLevel": "off",
+    "telemetry.feedback.enabled": false,
+    "workbench.enableExperiments": false,
+    "workbench.settings.enableNaturalLanguageSearch": false,
+    "update.mode": "start",
+    "extensions.autoCheckUpdates": false,
+    "extensions.ignoreRecommendations": true,
+    "security.workspace.trust.untrustedFiles": "open",
+    "security.workspace.trust.enabled": false
+}
