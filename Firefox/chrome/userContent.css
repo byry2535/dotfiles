@@ -1,0 +1,31 @@
+:root,
+* {
+  scrollbar-width: thin !important;
+}
+
+html {
+  scroll-behavior: smooth !important;
+}
+
+@-moz-document url("about:privatebrowsing") {
+  .showPrivate::before,
+  .nova-subheader,
+  [data-l10n-id="about-private-browsing-nova-info-subheader2"],
+  .private-browsing-info,
+  .info,
+  .footer,
+  .discovery-link,
+  .search-inner-wrapper,
+  .search-handoff-button,
+  .info-border,
+  [class*="watermark"],
+  [class*="background-image"] {
+    display: none !important;
+  }
+
+  body,
+  main {
+    background: #18171c !important;
+    font-family: "JetBrains Mono", monospace !important;
+  }
+}

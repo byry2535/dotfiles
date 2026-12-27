@@ -1,0 +1,38 @@
+:root {
+  font-family: "JetBrains Mono", monospace !important;
+  scrollbar-width: thin !important;
+}
+
+.tab-background {
+  border-radius: 4px !important;
+}
+
+#urlbar-background,
+#searchbar,
+.toolbarbutton-1 > .toolbarbutton-icon,
+.toolbarbutton-1 > .toolbarbutton-badge-stack {
+  border-radius: 4px !important;
+}
+
+menupopup,
+panel {
+  --panel-border-radius: 4px !important;
+}
+
+.private-browsing-indicator-with-label,
+#private-browsing-indicator-with-label,
+.private-browsing-indicator-icon,
+#private-browsing-indicator-icon,
+.private-browsing-indicator,
+#private-browsing-indicator {
+  display: none !important;
+}
+
+/*
+
+- about:config
+- ui.key.menuAccessKeyFocuses = false
+- widget.non-native-theme.scrollbar.size = 2
+- idget.non-native-theme.scrollbar.style = 2
+
+*/
