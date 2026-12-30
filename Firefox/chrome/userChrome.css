@@ -19,13 +19,14 @@ panel {
   --panel-border-radius: 4px !important;
 }
 
-.private-browsing-indicator-with-label,
-#private-browsing-indicator-with-label,
-.private-browsing-indicator-icon,
-#private-browsing-indicator-icon,
-.private-browsing-indicator,
-#private-browsing-indicator {
-  display: none !important;
+[id*="private-browsing"],
+[class*="private-browsing"],
+[id*="private-browsing"] *,
+[class*="private-browsing"] * {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
 }
 
 /*
@@ -33,6 +34,6 @@ panel {
 - about:config
 - ui.key.menuAccessKeyFocuses = false
 - widget.non-native-theme.scrollbar.size = 2
-- idget.non-native-theme.scrollbar.style = 2
+- widget.non-native-theme.scrollbar.style = 2
 
 */
